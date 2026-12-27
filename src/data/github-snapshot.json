@@ -1,0 +1,175 @@
+{
+ "takenAt": "2026-12-26",
+ "user": {
+  "public_repos": 15,
+  "followers": 0,
+  "created_at": "2025-11-25T01:02:59Z"
+ },
+ "repos": [
+  {
+   "name": "loan-default-risk-analysis",
+   "description": "How much original principal is tied to defaults? Explore 255,347 loans by size, purpose and interest rate with Python, DuckDB SQL, Snowflake and Power BI.",
+   "html_url": "https://github.com/vishweshgade1225-dot/loan-default-risk-analysis",
+   "homepage": null,
+   "language": "HTML",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-26T16:53:36Z",
+   "fork": false
+  },
+  {
+   "name": "bank-customer-churn-analysis",
+   "description": "France and Germany recorded almost equal customer exits despite a twofold difference in customer base. Explore 10,000 records by market, product count and activity with Power BI, Python and SQL.",
+   "html_url": "https://github.com/vishweshgade1225-dot/bank-customer-churn-analysis",
+   "homepage": null,
+   "language": "HTML",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-26T06:05:10Z",
+   "fork": false
+  },
+  {
+   "name": "credit-card-fraud-detection",
+   "description": "How many fraud alerts should analysts review? A 92,576-transaction backtest comparing detection and false alarms across eight hourly review limits using Python, SQL, Snowflake and Power BI.",
+   "html_url": "https://github.com/vishweshgade1225-dot/credit-card-fraud-detection",
+   "homepage": null,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-25T17:53:32Z",
+   "fork": false
+  },
+  {
+   "name": "financial-data-quality-monitoring",
+   "description": "Financial data quality monitoring across 46,557 synthetic payment and ledger records with Snowflake SQL, Python, Power BI and a searchable investigation queue.",
+   "html_url": "https://github.com/vishweshgade1225-dot/financial-data-quality-monitoring",
+   "homepage": null,
+   "language": "HTML",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-25T09:25:05Z",
+   "fork": false
+  },
+  {
+   "name": "banking-transaction-reconciliation",
+   "description": "Reconciliation of 46,557 synthetic card payment and ledger rows using Snowflake SQL, Python and Power BI. Includes a searchable exception queue and independent validation.",
+   "html_url": "https://github.com/vishweshgade1225-dot/banking-transaction-reconciliation",
+   "homepage": null,
+   "language": "HTML",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-24T09:34:47Z",
+   "fork": false
+  },
+  {
+   "name": "sasrart",
+   "description": null,
+   "html_url": "https://github.com/vishweshgade1225-dot/sasrart",
+   "homepage": null,
+   "language": "JavaScript",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-23T08:05:03Z",
+   "fork": false
+  },
+  {
+   "name": "vishwesh-portfolio",
+   "description": "Modern personal portfolio website showcasing my web development, AI/ML skills, projects, and services.",
+   "html_url": "https://github.com/vishweshgade1225-dot/vishwesh-portfolio",
+   "homepage": null,
+   "language": "HTML",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-14T07:00:54Z",
+   "fork": false
+  },
+  {
+   "name": "SORTNEXUS-AI",
+   "description": "Interactive visualizer for 10 sorting algorithms, with side-by-side races, performance benchmarks, and step-by-step lessons.",
+   "html_url": "https://github.com/vishweshgade1225-dot/SORTNEXUS-AI",
+   "homepage": "",
+   "language": "JavaScript",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-11-08T17:48:23Z",
+   "fork": false
+  },
+  {
+   "name": "Engineering-Laboratory-Equipment-Allocation-System",
+   "description": "A Python-based Operating Systems project demonstrating counting semaphores and multithreading for resource management. Includes four exercises covering uncontrolled access, Semaphore(3), capacity modification, and printer allocation. Uses threading, acquire(), and release() to prevent resource over-allocation and manage concurrency.",
+   "html_url": "https://github.com/vishweshgade1225-dot/Engineering-Laboratory-Equipment-Allocation-System",
+   "homepage": null,
+   "language": "Python",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "pushed_at": "2026-11-08T17:16:48Z",
+   "fork": false
+  },
+  {
+   "name": "IoT-Environmental-Monitoring-Dashboard",
+   "description": "A cloud-based IoT Environmental Monitoring Dashboard built with Python, Streamlit, and AWS. Features automated sensor data simulation, real-time-style monitoring, interactive analytics, environmental alerts, and historical data visualization. Integrates AWS Lambda, DynamoDB, API Gateway, and EventBridge for serverless data processing.",
+   "html_url": "https://github.com/vishweshgade1225-dot/IoT-Environmental-Monitoring-Dashboard",
+   "homepage": null,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-10-15T10:46:26Z",
+   "fork": false
+  },
+  {
+   "name": "SmartSupport-AI",
+   "description": "SmartSupport AI is an AI-powered customer support chatbot built using Python, Streamlit, and Google Gemini AI. It offers real-time assistance with order tracking, refund requests, shipping information, and support tickets. Features include conversational AI, chat history, automated responses, and JSON-based data management.",
+   "html_url": "https://github.com/vishweshgade1225-dot/SmartSupport-AI",
+   "homepage": null,
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-10-13T06:56:25Z",
+   "fork": false
+  },
+  {
+   "name": "Machine-Learning-Minor-Projects",
+   "description": "A collection of machine learning minor projects focused on practical implementation of data preprocessing, exploratory data analysis, model training, and evaluation.This repository includes beginner-friendly projects using Python, Pandas, Scikit-learn, and Matplotlib, covering classification, predictive modeling, and other foundational ML concepts.",
+   "html_url": "https://github.com/vishweshgade1225-dot/Machine-Learning-Minor-Projects",
+   "homepage": null,
+   "language": "Jupyter Notebook",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-09-03T09:22:49Z",
+   "fork": false
+  },
+  {
+   "name": "Object-Detection-TensorFlow",
+   "description": "Object Detection using TensorFlow and Python. This project demonstrates image-based object detection using TensorFlow, OpenCV, NumPy, Pandas, and Matplotlib. It includes data handling, image processing, model implementation, object detection, and visualization of results, providing a practical introduction to computer vision and deep learning.",
+   "html_url": "https://github.com/vishweshgade1225-dot/Object-Detection-TensorFlow",
+   "homepage": null,
+   "language": "Jupyter Notebook",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-09-02T04:42:44Z",
+   "fork": false
+  },
+  {
+   "name": "Text-Classification-using-TensorFlow",
+   "description": "A machine learning project that classifies text into predefined categories using TensorFlow. It includes data preprocessing, model training, evaluation, and prediction with deep learning techniques.",
+   "html_url": "https://github.com/vishweshgade1225-dot/Text-Classification-using-TensorFlow",
+   "homepage": null,
+   "language": "Jupyter Notebook",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "pushed_at": "2026-08-16T13:33:50Z",
+   "fork": false
+  },
+  {
+   "name": "Landmark-Detection-Using-TensorFlow",
+   "description": "Landmark Detection and Classification using TensorFlow and EfficientNetB0 to identify 24 Indian monuments through transfer learning and deep learning techniques.",
+   "html_url": "https://github.com/vishweshgade1225-dot/Landmark-Detection-Using-TensorFlow",
+   "homepage": null,
+   "language": "Jupyter Notebook",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "pushed_at": "2026-07-08T07:05:24Z",
+   "fork": false
+  }
+ ]
+}
