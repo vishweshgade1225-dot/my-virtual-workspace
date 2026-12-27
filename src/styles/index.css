@@ -20,6 +20,12 @@
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+/* Netlify's free plan puts a badge in the bottom right corner. When it is there,
+   --badge moves the corner controls above it, and --lift the wide ones on narrower screens. */
+:root { --badge: 0px; --lift: 0px; }
+:root:has(#nl-badge-frame) { --badge: 3.25rem; }
+@media (width < 1100px) { :root:has(#nl-badge-frame) { --lift: 3.25rem; } }
+
 @layer base {
   html { background: var(--color-night); color: var(--color-paper); -webkit-font-smoothing: antialiased; }
   body { font-family: var(--font-sans); overflow: hidden; overscroll-behavior: none; }

@@ -76,7 +76,7 @@ export function LoadingScreen() {
           </div>
         </div>
       </div>
-      <div className="relative flex flex-wrap items-center justify-center gap-x-3 gap-y-2 px-5 pb-[max(1.5rem,env(safe-area-inset-bottom))] sm:justify-between sm:px-8">
+      <div className="relative flex flex-wrap items-center justify-center gap-x-3 gap-y-2 px-5 pb-[calc(max(1.5rem,env(safe-area-inset-bottom))+var(--badge))] sm:justify-between sm:px-8">
         <button onClick={() => { setSound(!sound); set({ sound: !sound }) }} aria-pressed={sound} className="btn btn-ghost">
           {sound ? <Volume2 size={17} /> : <VolumeX size={17} />} {sound ? 'Sound on' : 'Sound off'}
         </button>

@@ -53,7 +53,7 @@ export default function ScreenHost({ id }: { id: FocusId }) {
     ? { left: 0, right: 0, top: h * SHEET_TOP, bottom: 0 }
     : onObject
       ? { left: rect.x, top: rect.y, width: rect.w, height: rect.h, borderRadius: id === 'contact' ? 0 : rect.w * (RADIUS[id] ?? 0) }
-      : { right: 28, top: 80, bottom: 28, width: panelWidth(w) }
+      : { right: 28, top: 80, bottom: 'calc(28px + var(--badge))', width: panelWidth(w) }
   const from = compact ? { y: '100%' } : onObject ? { opacity: 0 } : { opacity: 0, x: 44 }
 
   return (
@@ -63,7 +63,7 @@ export default function ScreenHost({ id }: { id: FocusId }) {
         initial={from} animate={{ opacity: 1, x: 0, y: 0 }} exit={{ ...from, transition: { duration: 0.22 } }}
         transition={onObject ? { duration: 0.35 } : { type: 'spring', stiffness: 300, damping: 34 }}
         style={style}
-        className={`fixed z-20 overflow-hidden outline-none ${compact ? 'glass rounded-t-[24px] !border-x-0 !border-b-0 !bg-[#0e1224]/95' : onObject ? '' : 'glass rounded-[22px]'}`}
+        className={`fixed z-20 overflow-hidden outline-none ${compact ? 'glass rounded-t-[24px] pb-[var(--badge)] !border-x-0 !border-b-0 !bg-[#0e1224]/95' : onObject ? '' : 'glass rounded-[22px]'}`}
       >
         {onObject && id === 'contact' ? <div className="h-full bg-[#050609]"><div className="h-full overflow-hidden" style={{ borderRadius: rect.w * RADIUS.contact! }}>{body(id, true)}</div></div> : body(id, onObject)}
       </motion.div>

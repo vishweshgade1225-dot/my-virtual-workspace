@@ -54,7 +54,7 @@ export default function Workspace() {
       <AnimatePresence>{roam && tutorial && !assistant && <Tutorial key="tut" />}</AnimatePresence>
       <AnimatePresence>
         {roam && !assistant && !compact && (
-          <motion.button key="bot" initial={{ opacity: 0, scale: 0.7 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.7 }} whileHover={{ y: -4 }} onClick={() => useStore.getState().set({ assistant: true, tutorial: false })} className="glass fixed right-7 bottom-4 z-30 flex h-[58px] items-center gap-2.5 rounded-[20px] pr-4 pl-3 text-[15px] font-semibold">
+          <motion.button key="bot" initial={{ opacity: 0, scale: 0.7 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.7 }} whileHover={{ y: -4 }} onClick={() => useStore.getState().set({ assistant: true, tutorial: false })} className="glass fixed right-7 bottom-[calc(1rem+var(--badge))] z-30 flex h-[58px] items-center gap-2.5 rounded-[20px] pr-4 pl-3 text-[15px] font-semibold">
             <BotFace size={32} /> Ask the robot
           </motion.button>
         )}

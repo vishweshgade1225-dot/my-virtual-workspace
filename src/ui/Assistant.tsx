@@ -34,7 +34,7 @@ export function Assistant() {
     setLog((l) => [...l, a])
   }
   return (
-    <motion.section role="dialog" aria-label="Robot assistant" initial={{ opacity: 0, y: 26, scale: 0.97 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: 18, scale: 0.98 }} transition={{ type: 'spring', stiffness: 360, damping: 32 }} className="glass fixed right-3 bottom-28 left-3 z-40 flex h-[min(480px,60vh)] flex-col overflow-hidden rounded-[22px] sm:right-7 sm:bottom-24 sm:left-auto sm:w-[370px]">
+    <motion.section role="dialog" aria-label="Robot assistant" initial={{ opacity: 0, y: 26, scale: 0.97 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: 18, scale: 0.98 }} transition={{ type: 'spring', stiffness: 360, damping: 32 }} className="glass fixed right-3 bottom-[calc(7rem+var(--lift))] left-3 z-40 flex h-[min(480px,60vh)] flex-col overflow-hidden rounded-[22px] sm:right-7 sm:bottom-[calc(6rem+var(--lift))] sm:left-auto sm:w-[370px]">
       <div className="flex items-center gap-3 border-b border-line p-3.5 pl-4">
         <BotFace /><h2 className="flex-1 text-[17px] font-bold">Ask the robot</h2>
         <button onClick={() => set({ assistant: false })} aria-label="Close" className="grid size-9 place-items-center rounded-lg text-soft hover:bg-white/10"><X size={18} /></button>

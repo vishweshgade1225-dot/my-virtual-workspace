@@ -57,8 +57,9 @@ When you open the laptop, a monitor, the phone or the résumé, the camera lines
 
 Nothing has been published. When you're ready: push to GitHub, import the repository in Netlify and deploy. `netlify.toml` has the settings.
 
+- **Visibility:** Netlify keeps new sites private. Make production public under Manage, then Who can see it.
 - **Link previews:** full addresses are filled in at build time from the site's address on Netlify.
 - **Netlify Forms:** set `contactForm.provider` to `'netlify'` and enable form detection.
-- **Robot with AI (optional):** it already answers from your data with no key. To use Claude, add `ANTHROPIC_API_KEY` and `VITE_ASSISTANT_REMOTE=true` in Netlify's environment variables. The key stays in the server function. Usage is billed to your account.
+- **Robot with AI (optional):** it already answers from your data with no key. It stays off until `VITE_ASSISTANT_REMOTE=true` is set in Netlify's environment variables, along with `ANTHROPIC_API_KEY`. The key stays in the server function. Usage is billed to your account.
 
 Asset licences are in [CREDITS.md](CREDITS.md).

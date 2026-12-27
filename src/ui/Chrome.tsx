@@ -83,7 +83,7 @@ export function Dock({ compact }: { compact: boolean }) {
   const mac = /mac|iphone|ipad/i.test(navigator.userAgent)
   const show = compact ? SECTIONS.filter((s) => ['projects', 'skills', 'resume', 'contact'].includes(s.id)) : SECTIONS
   return (
-    <motion.nav aria-label="Workspace" initial={{ y: 90, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: 90, opacity: 0 }} transition={spring} className="fixed inset-x-0 bottom-[max(1rem,env(safe-area-inset-bottom))] z-30 mx-auto w-fit max-w-[calc(100vw-24px)]">
+    <motion.nav aria-label="Workspace" initial={{ y: 90, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: 90, opacity: 0 }} transition={spring} className="fixed inset-x-0 bottom-[calc(max(1rem,env(safe-area-inset-bottom))+var(--lift))] z-30 mx-auto w-fit max-w-[calc(100vw-24px)]">
       <div className="glass flex items-center gap-0.5 rounded-[20px] p-1.5">
         {show.map(({ id, label, Icon }) =>
           compact ? (
@@ -156,7 +156,7 @@ export function Tutorial() {
     ? [['Tap', 'anything with an amber dot'], ['Drag', 'to look around'], ['Pinch', 'to get closer']]
     : [['Click', 'anything with an amber dot'], ['Drag', 'to look around, scroll to lean in'], ['Esc', 'brings you back here']]
   return (
-    <motion.aside aria-label="How this works" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 16 }} transition={{ ...spring, delay: 0.1 }} className="glass fixed inset-x-3 bottom-28 z-30 mx-auto max-w-[400px] rounded-2xl p-5 sm:bottom-24">
+    <motion.aside aria-label="How this works" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 16 }} transition={{ ...spring, delay: 0.1 }} className="glass fixed inset-x-3 bottom-[calc(7rem+var(--lift))] z-30 mx-auto max-w-[400px] rounded-2xl p-5 sm:bottom-[calc(6rem+var(--lift))]">
       <h2 className="text-[20px] font-bold">Make yourself at home</h2>
       <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-[15.5px]">{tips.map(([k, v]) => <div key={k} className="contents"><dt className="font-bold text-amber">{k}</dt><dd className="text-soft">{v}</dd></div>)}</dl>
       <button onClick={done} className="btn btn-main mt-4 w-full">Got it</button>
@@ -173,7 +173,7 @@ export function Toast() {
     return () => clearTimeout(t)
   }, [toast, set])
   return (
-    <div aria-live="polite" className="pointer-events-none fixed inset-x-3 bottom-28 z-40 flex justify-center sm:bottom-24">
+    <div aria-live="polite" className="pointer-events-none fixed inset-x-3 bottom-[calc(7rem+var(--lift))] z-40 flex justify-center sm:bottom-[calc(6rem+var(--lift))]">
       <AnimatePresence mode="wait">
         {toast && (
           <motion.div key={toast.id} initial={{ opacity: 0, y: 18, scale: 0.97 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: 10 }} transition={spring} className="glass pointer-events-auto flex max-w-[460px] items-start gap-3 rounded-2xl py-3.5 pr-2.5 pl-4">
