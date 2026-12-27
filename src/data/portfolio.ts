@@ -190,6 +190,31 @@ export const portfolio: Portfolio = {
       github: repo('loan-default-risk-analysis'),
     },
     {
+      id: 'stock-portfolio',
+      title: 'Stock Portfolio Analysis',
+      tagline: 'Did equal industry weights beat the market?',
+      category: 'Data & Analytics',
+      year: '2026',
+      summary: 'Compares a portfolio split evenly across 12 US industries with the broad market, from 2016 through 2025.',
+      problem: 'Spreading money evenly held up better in 2022. One good year doesn’t show whether it paid off over a decade.',
+      process: [
+        'Built both monthly return series from the Kenneth R. French Data Library, each starting with $10,000.',
+        'Measured growth, volatility, drawdown and Sharpe ratio over the same 120 months.',
+        'Built an offline dashboard and a Power BI report, then cross-checked annual returns in DuckDB and Snowflake.',
+      ],
+      results: [
+        'The even split lost 12.71% in 2022, against 19.87% for the market.',
+        'Over ten years the market still finished $5,852.04 ahead: $39,574.11 against $33,722.07.',
+      ],
+      tech: ['Python', 'Pandas', 'DuckDB', 'SQL', 'Snowflake', 'Power BI'],
+      screenshots: [
+        { src: '/projects/stock-1.webp', caption: 'Growth of $10,000' },
+        { src: '/projects/stock-2.webp', caption: 'Declines from the previous peak' },
+      ],
+      github: repo('stock-market-portfolio-analysis'),
+      note: 'A historical simulation without fees, taxes or trading costs. Not investment advice.',
+    },
+    {
       id: 'churn',
       title: 'Bank Customer Churn',
       tagline: 'Where should a retention team start?',

@@ -1,11 +1,33 @@
 {
- "takenAt": "2026-12-26",
+ "takenAt": "2026-12-27",
  "user": {
-  "public_repos": 15,
+  "public_repos": 17,
   "followers": 0,
   "created_at": "2025-11-25T01:02:59Z"
  },
  "repos": [
+  {
+   "name": "my-virtual-workspace",
+   "description": null,
+   "html_url": "https://github.com/vishweshgade1225-dot/my-virtual-workspace",
+   "homepage": null,
+   "language": "TypeScript",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-27T10:30:35Z",
+   "fork": false
+  },
+  {
+   "name": "stock-market-portfolio-analysis",
+   "description": "What changed when 12 US industries received equal weights? A 2016–2025 comparison of compound growth, volatility and drawdowns using Python, DuckDB SQL, Snowflake and Power BI.",
+   "html_url": "https://github.com/vishweshgade1225-dot/stock-market-portfolio-analysis",
+   "homepage": null,
+   "language": "HTML",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-27T04:41:25Z",
+   "fork": false
+  },
   {
    "name": "loan-default-risk-analysis",
    "description": "How much original principal is tied to defaults? Explore 255,347 loans by size, purpose and interest rate with Python, DuckDB SQL, Snowflake and Power BI.",
