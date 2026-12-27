@@ -4,8 +4,8 @@ import { portfolio } from '../../src/data/portfolio.ts'
 
 /**
  * OPTIONAL. The robot works without this, using its built-in local FAQ.
- * It only answers when ANTHROPIC_API_KEY is set in Netlify's environment
- * and the site was built with VITE_ASSISTANT_REMOTE=true.
+ * It only answers when VITE_ASSISTANT_REMOTE=true and ANTHROPIC_API_KEY
+ * are both set in Netlify's environment.
  * The key never reaches the browser.
  */
 const { contactForm: _form, resume: _resume, ...facts } = portfolio
@@ -24,7 +24,8 @@ const json = (body: unknown, status = 200) => Response.json(body, { status, head
 
 export default async (req: Request) => {
   if (req.method !== 'POST') return json({ error: 'method' }, 405)
-  if (!process.env.ANTHROPIC_API_KEY) return json({ error: 'not_configured' }, 503)
+  // Hosts can supply a key by themselves, so a key alone must not switch this on.
+  if (process.env.VITE_ASSISTANT_REMOTE !== 'true' || !process.env.ANTHROPIC_API_KEY) return json({ error: 'not_configured' }, 503)
 
   let question = ''
   try {
